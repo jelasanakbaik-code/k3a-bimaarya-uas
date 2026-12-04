@@ -1,0 +1,6 @@
+{
+  "name": "KerjaFlow HRM & ESS",
+  "description": "Sistem Manajemen SDM Terintegrasi: Backoffice Management & Mobile PWA Employee Self Service (ESS) dengan Presensi Selfie, Cuti, dan Payroll Harian.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
